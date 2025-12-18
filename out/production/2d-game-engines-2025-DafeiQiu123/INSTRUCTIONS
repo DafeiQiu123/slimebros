@@ -1,0 +1,141 @@
+Final
+
+          player 1         player 2 
+move left    A               <-
+move right   D               ->
+jump         W            up arrow
+aiming      Q/E              J/K
+shoot      Space              L
+Reset Current Level       R
+Quit With Auto Save      ESC
+===========================================================================================================================================
+
+Nin 1.0
+
+The game begins in Start screen, click Start or load from save to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, your progress will automatically be saved, press R to reset map and location, press C to print collision, press G to print graphic system debug lines. Scroll to zoom.
+
+Press A and D to move left and right. Press W to jump, can double jump. Click mouse to shoot. 
+
+Player: mass 30, restitution 0.5, Polygon shape
+
+WaterTile: movable. mass 30, restitution 1, AAB shape
+
+SandTile: background
+
+RockTile: static, mass Infinite, restitution 0.2, AAB shape
+
+Door (WaterTile): collide to enter next level
+
+===========================================================================================================================================
+Nin 1.0
+
+The game begins in Start screen, click Start buttons to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, press R to reset map and location, press C to print collision, press G to print graphic system debug lines. Scroll to zoom.
+
+Press A and D to move left and right. Press W to jump, can double jump.
+
+Player: mass 30, restitution 0.5, Polygon shape
+
+WaterTile: movable. mass 30, restitution 1, AAB shape
+
+SandTile: background
+
+RockTile: static, mass Infinite, restitution 0.2, AAB shape
+
+=============================================================================================================================================
+
+Wiz 2.0
+
+The game begins in Start screen, click Start buttons to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, press R to reset map and location, press C to print collision debug lines, press G to print graphic system debug lines, press P to toggle the pathfinding debug. Scroll to zoom.
+
+Player 1 (Green):
+
+Left click to shoot. W,A,S,D to move. 5 health. -1 when collide with enemy
+
+Player 2 (Red):
+
+Cannot shoot, Up,Left,Down,Right Arrow to move. 5 health. -1 when collide with enemy
+
+Enemy: 
+
+Will chase player 1 within 3 Tiles range, once start chasing give up if player is out of 5 Tiles range, stay idle otherwise. 3 health. -1 when shooted
+
+WaterTile: goal, reach it to win.
+
+SandTile: passible for all
+
+RockTile: impassible for all
+
+GrassTile: passible for bullet, impassible for player and enemies
+
+
+
+=============================================================================================================================================
+
+Wiz 1.0
+
+The game begins in Start screen, click Start buttons to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, press R to reset map and location, press C to print collision debug lines, press G to print graphic system debug lines. Scroll to zoom.
+
+Left click to shoot. W,A,S,D to move.
+
+WaterTile: goal, reach it to win.
+
+SandTile: passible for all
+
+RockTile: impassible for all
+
+GrassTile: passible for bullet, impassible for player and enemies
+
+Enemy: can be killed by shooted three times
+
+=============================================================================================================================================
+
+Alc 2.0
+
+The game begins in Start screen, click Start game button or press Space to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, press R to reset canvas, press C to print collision debug lines, press G to print graphic system debug lines.
+
+Left click to interact with elements.
+
+Right click to pan the viewport.
+
+Scroll to zoom.
+
+Starting Element: Water, Fire, Earth, and Air
+
+Water + Fire = Cat； Earth + Air = Dog; Cat + Dog = Bunny
+
+Move element to Trash Bin to remove it.
+
+=============================================================================================================================================
+
+Alc 1.0
+
+The game begins in Start screen, click Start game button or press Space to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen, press R to reset canvas
+
+Left click to interact with elements.
+
+Right click to pan the viewport.
+
+Scroll to zoom.
+
+=============================================================================================================================================
+
+Tic 1.0 
+
+The game begins in Start screen, click Start game button or press Space to begin, press ESC to exit;
+
+Once started, player can press ESC for start screen; 
+
+Once draw or wins, player can press R to restart and ESC for start screen.
+
